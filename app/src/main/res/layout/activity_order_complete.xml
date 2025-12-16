@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#FFFFFF"
+    android:padding="32dp">
+
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/bg_centang"
+        android:layout_marginBottom="24dp"
+        />
+
+    <TextView
+        android:id="@+id/tv_status_order"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pesanan Masuk!"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:textColor="#212121"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tv_timer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Waktu ganti pesanan: 02:00"
+        android:textColor="#F44336"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/tv_desc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Silakan duduk santai. Pelayan kami akan segera mengantar pesanan ke mejamu."
+        android:textAlignment="center"
+        android:textSize="16sp"
+        android:textColor="#757575"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btn_cancel_order"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="BATALKAN PESANAN"
+        android:backgroundTint="#F44336"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btn_back_menu"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="KEMBALI KE MENU"
+        android:backgroundTint="#FF6F00"
+        android:textStyle="bold"/>
+
+</LinearLayout>
